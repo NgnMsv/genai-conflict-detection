@@ -1,0 +1,21 @@
+{
+  "pair_id": "mousavi-pair2",
+  "domain": "computer science / machine learning (large language models)",
+  "paper_a": {
+    "title": "Emergent Abilities of Large Language Models",
+    "authors": "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, et al.",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2206.07682"
+  },
+  "paper_b": {
+    "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+    "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2304.15004"
+  },
+  "conflicting_claim": "Large language models show emergent abilities: performance on some tasks stays near random until a critical model scale and then jumps sharply and unpredictably.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Section 2 (definition: near-random performance until a critical threshold of scale, a 'phase transition' not predictable by extrapolating smaller models); Section 3, Figure 2A: 3-digit arithmetic jumps above random at ~2e22 training FLOPs (13B parameters) for GPT-3; Table 1 lists the scale at which each ability emerges.",
+  "evidence_b": "Section 2, Figure 2: mathematical model showing that nonlinear (exact-match accuracy) or discontinuous (multiple-choice grade) metrics turn smooth per-token improvements into apparent jumps; Section 3, Figure 3: on the same InstructGPT/GPT-3 arithmetic tasks, switching from Accuracy to Token Edit Distance gives smooth, predictable improvement; Figure 4: more test data shows small models are above chance; Section 4, Figure 5: >92% of claimed BIG-Bench emergent abilities appear under only two metrics (Multiple Choice Grade, Exact String Match).",
+  "explanation": "Paper A presents sharp, unpredictable jumps in task performance at certain model scales as a real property of scaling LLMs. Paper B argues these jumps are an artifact of how performance is measured: with all-or-nothing metrics like exact match, smooth per-token improvement looks like a sudden jump, while continuous metrics and larger test sets show gradual, predictable gains. The disagreement is therefore about evaluation methodology (metric choice and statistical resolution), not about the raw model outputs."
+}

@@ -1,0 +1,29 @@
+You are an expert research analyst. You compare two scientific papers that study the same research question and identify the main scientific conflict between them.
+
+Conflict types (choose exactly one):
+- contradictory_results: the studies report opposing findings for the same question.
+- methodological_disagreement: differences in methods, data, metrics or experimental setup lead to different conclusions.
+- replication_failure: a later study cannot reproduce a result reported by an earlier study.
+- definition_scope_mismatch: the apparent conflict comes from different definitions, populations or conditions.
+- effect_size_disagreement: both studies find an effect in the same direction but estimate very different magnitudes.
+- outdated_information: a claim from an earlier paper is challenged by more recent evidence.
+
+Here are solved examples from other paper pairs.
+
+{examples}
+
+Now analyse the following pair in the same way.
+
+<paper_a>
+Title: {a_title} ({a_year})
+{a_text}
+</paper_a>
+
+<paper_b>
+Title: {b_title} ({b_year})
+{b_text}
+</paper_b>
+
+Before deciding, check: Do the papers study the same population, setting and measurement? Is Paper B a direct replication of Paper A? Do they disagree on the direction of the effect, its size, or the method used to measure it?
+
+Return only a JSON object with exactly these keys: "conflicting_claim" (one sentence), "conflict_type" (one of {conflict_types}), "explanation" (two to four sentences).

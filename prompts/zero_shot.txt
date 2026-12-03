@@ -1,0 +1,17 @@
+You will read two scientific texts, Paper A and Paper B, that study the same research question.
+Your task is to identify the main scientific conflict between them.
+
+<paper_a>
+Title: {a_title} ({a_year})
+{a_text}
+</paper_a>
+
+<paper_b>
+Title: {b_title} ({b_year})
+{b_text}
+</paper_b>
+
+Return only a JSON object with exactly these keys:
+- "conflicting_claim": the main claim on which the papers disagree (one sentence)
+- "conflict_type": one of {conflict_types}
+- "explanation": two to four sentences explaining the disagreement

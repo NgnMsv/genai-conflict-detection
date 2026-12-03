@@ -1,0 +1,21 @@
+{
+  "pair_id": "mousavi-pair1",
+  "domain": "human-computer interaction / cognitive psychology",
+  "paper_a": {
+    "title": "Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity",
+    "authors": "Adrian F. Ward, Kristen Duke, Ayelet Gneezy, Maarten W. Bos",
+    "year": 2017,
+    "doi_or_url": "https://doi.org/10.1086/691462"
+  },
+  "paper_b": {
+    "title": "Reexamining the \"brain drain\" effect: A replication of Ward et al. (2017)",
+    "authors": "Ana C. Ruiz Pardo, John Paul Minda",
+    "year": 2022,
+    "doi_or_url": "https://doi.org/10.1016/j.actpsy.2022.103717"
+  },
+  "conflicting_claim": "The mere presence of one's own smartphone (e.g., on the desk) reduces available cognitive capacity (working memory) even when the phone is not used.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Experiments 1 and 2 (General Discussion): participants with the phone on the desk scored lower on working memory capacity (OSpan) and fluid intelligence (Raven's matrices) than those whose phone was in another room; Experiment 2 reports this effect is strongest for people high in smartphone dependence, while sustained attention (Go/No-Go) was unaffected.",
+  "evidence_b": "Section 3.1.1 and Fig. 1: pre-registered direct replication of Ward et al.'s Experiment 2 (3 location x 2 power ANOVA) found no main effect of smartphone location on OSpan, F(2, 377) = 0.10, p = .91; Section 4.3: smartphone dependence/attachment did not moderate OSpan performance; Section 4.1 concludes the brain drain effect was not replicated.",
+  "explanation": "Paper A reports that having your own phone nearby lowers working memory and fluid intelligence, especially for phone-dependent people. Paper B ran a pre-registered direct replication of Paper A's second experiment with the same tasks and conditions and found no difference between phone locations and no moderation by dependence. Both agree that sustained attention (Go/No-Go) and phone power state do not matter; they disagree on the central working-memory effect."
+}

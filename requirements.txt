@@ -1,0 +1,5 @@
+google-genai>=1.0
+# optional, only if you switch provider:
+# openai
+# anthropic
+# requests

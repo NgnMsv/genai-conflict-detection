@@ -1,0 +1,21 @@
+{
+  "pair_id": "mousavi-pair3",
+  "domain": "human-computer interaction / explainable AI",
+  "paper_a": {
+    "title": "On Human Predictions with Explanations and Predictions of Machine Learning Models: A Case Study on Deception Detection",
+    "authors": "Vivian Lai, Chenhao Tan",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1811.07901"
+  },
+  "paper_b": {
+    "title": "Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance",
+    "authors": "Gagan Bansal, Tongshuang Wu, Joyce Zhou, Raymond Fok, Besmira Nushi, Ece Kamar, Marco Tulio Ribeiro, Daniel S. Weld",
+    "year": 2021,
+    "doi_or_url": "https://arxiv.org/abs/2006.14779"
+  },
+  "conflicting_claim": "Showing AI explanations alongside AI predictions improves the accuracy of human decisions.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Section 3 and Figure 3: deception detection on hotel reviews; the ML model (linear SVM) reaches 87% accuracy while unassisted humans are near chance (~50%); Figure 3(b) / Section 4: when predicted labels are shown, adding explanations raises human accuracy to a level similar to explicitly stating strong machine accuracy; explanations alone (without labels) only slightly improve accuracy.",
+  "evidence_b": "Abstract and Section 7: AI chosen to have accuracy comparable to humans (Beer, Amzbook, LSAT tasks, >1,500 participants); Figure 4A: all human-AI teams were complementary, but no explanation condition was significantly more accurate than simply showing the AI's confidence (e.g., Beer z = 1.31, p = .19); Figure 4B: explanations improved accuracy when the AI was right but lowered it when the AI was wrong; explanations mainly increased acceptance of the AI's recommendation regardless of correctness.",
+  "explanation": "Paper A finds that explanations help people make more accurate decisions, but in a setting where the AI is far better than humans, so following the AI more often automatically improves accuracy. Paper B deliberately uses an AI about as accurate as humans and compares against a stronger baseline (showing confidence), and finds explanations do not improve team accuracy; they just increase reliance on the AI, including when it is wrong. The papers measure different things under different conditions (AI much stronger vs comparable to humans), so the conflict is largely a scope mismatch rather than a direct contradiction."
+}
