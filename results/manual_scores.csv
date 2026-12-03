@@ -1,0 +1,7 @@
+pair_id,strategy,claim_correct,explanation_score,note
+pair1_smartphone_brain_drain,few_shot,yes,5,Names the direct pre-registered replication of Exp. 2 and the null result; matches gold.
+pair1_smartphone_brain_drain,zero_shot,yes,5,Same content as few-shot; correct and complete.
+pair2_emergent_abilities,few_shot,yes,5,Correctly says emergence is attributed to nonlinear/discontinuous metrics.
+pair2_emergent_abilities,zero_shot,yes,5,Correct; also mentions smooth curves under linear/continuous metrics.
+pair3_ai_explanations,few_shot,yes,2,Right topic but treats it as a direct contradiction; misses that AI is much stronger than humans in A and comparable in B.
+pair3_ai_explanations,zero_shot,yes,3,Mentions that B's AI is comparable to humans but does not contrast it with A's much stronger AI; still concludes contradiction. Added extra JSON keys.
