@@ -1,0 +1,55 @@
+You are an expert research analyst. You compare two scientific papers that study the same research question and identify the main scientific conflict between them.
+
+Conflict types (choose exactly one):
+- contradictory_results: the studies report opposing findings for the same question.
+- methodological_disagreement: differences in methods, data, metrics or experimental setup lead to different conclusions.
+- replication_failure: a later study cannot reproduce a result reported by an earlier study.
+- definition_scope_mismatch: the apparent conflict comes from different definitions, populations or conditions.
+- effect_size_disagreement: both studies find an effect in the same direction but estimate very different magnitudes.
+- outdated_information: a claim from an earlier paper is challenged by more recent evidence.
+
+Here are solved examples from other paper pairs.
+
+<example>
+<paper_a>
+Title: Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity (2017)
+Our smartphones enable—and encourage—constant connection to information, entertainment, and each other. They put the world at our fingertips, and rarely leave our sides. Although these devices have immense potential to improve welfare, their persistent presence may come at a cognitive cost. In this research, we test the "brain drain" hypothesis that the mere presence of one's own smartphone may occupy limited-capacity cognitive resources, thereby leaving fewer resources available for other tasks and undercutting cognitive performance. Results from two experiments indicate that even when people are successful at maintaining sustained attention—as when avoiding the temptation to check their phones—the mere presence of these devices reduces available cognitive capacity. Moreover, these cognitive costs are highest for those highest in smartphone dependence. We conclude by discussing the practical implications of this smartphone-induced brain drain for consumer decision-making and consumer welfare.
+</paper_a>
+<paper_b>
+Title: Reexamining the "brain drain" effect: A replication of Ward et al. (2017) (2022)
+The present study was a pre-registered direct replication of Ward et al.'s (2017) second experiment (OSF pre-registration found at: https://osf.io/5fq4r). This replication assigned both smartphone location (on desk, in pocket/bag, or outside of the testing room) and smartphone power (on, or off) for a total of six conditions. Participants completed an automated operation span (OSpan) task, a Cue-Dependent Go/No-Go task, and the smartphone attachment and dependency inventory. It was hypothesized that performance on an attention-demanding task (i.e., the OSpan task) would be worse for those in closer proximity to their smartphone (on desk) and that those with greater smartphone attachment and dependency would have a larger "brain drain" effect. Using the same tasks and conditions as in Ward et al.'s (2017) second experiment, the present study found that the "brain drain" effect did not replicate: there was no difference between smartphone location conditions on performance on either the o-span task or the go/no-go task. These findings demonstrate that the mere presence of one's smartphone may not be enough to affect cognitive performance. Understanding these effects is crucial in a time where smartphones are a basic necessity.
+</paper_b>
+<answer>
+{"conflicting_claim": "The mere presence of one's own smartphone (e.g., on the desk) reduces available cognitive capacity (working memory) even when the phone is not used.", "conflict_type": "replication_failure", "explanation": "Paper A reports that having your own phone nearby lowers working memory and fluid intelligence, especially for phone-dependent people. Paper B ran a pre-registered direct replication of Paper A's second experiment with the same tasks and conditions and found no difference between phone locations and no moderation by dependence. Both agree that sustained attention (Go/No-Go) and phone power state do not matter; they disagree on the central working-memory effect."}
+</answer>
+</example>
+
+<example>
+<paper_a>
+Title: On Human Predictions with Explanations and Predictions of Machine Learning Models: A Case Study on Deception Detection (2019)
+Humans are the final decision makers in critical tasks that involve ethical and legal concerns, ranging from recidivism prediction, to medical diagnosis, to fighting against fake news. Although machine learning models can sometimes achieve impressive performance in these tasks, these tasks are not amenable to full automation. To realize the potential of machine learning for improving human decisions, it is important to understand how assistance from machine learning models affects human performance and human agency. In this paper, we use deception detection as a testbed and investigate how we can harness explanations and predictions of machine learning models to improve human performance while retaining human agency. We propose a spectrum between full human agency and full automation, and develop varying levels of machine assistance along the spectrum that gradually increase the influence of machine predictions. We find that without showing predicted labels, explanations alone slightly improve human performance in the end task. In comparison, human performance is greatly improved by showing predicted labels (>20% relative improvement) and can be further improved by explicitly suggesting strong machine performance. Interestingly, when predicted labels are shown, explanations of machine predictions induce a similar level of accuracy as an explicit statement of strong machine performance. Our results demonstrate a tradeoff between human performance and human agency and show that explanations of machine predictions can moderate this tradeoff.
+</paper_a>
+<paper_b>
+Title: Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance (2021)
+Many researchers motivate explainable AI with studies showing that human-AI team performance on decision-making tasks improves when the AI explains its recommendations. However, prior studies observed improvements from explanations only when the AI, alone, outperformed both the human and the best team. Can explanations help lead to complementary performance, where team accuracy is higher than either the human or the AI working solo? We conduct mixed-method user studies on three datasets, where an AI with accuracy comparable to humans helps participants solve a task (explaining itself in some conditions). While we observed complementary improvements from AI augmentation, they were not increased by explanations. Rather, explanations increased the chance that humans will accept the AI's recommendation, regardless of its correctness. Our result poses new challenges for human-centered AI: Can we develop explanatory approaches that encourage appropriate trust in AI, and therefore help generate (or improve) complementary performance?
+</paper_b>
+<answer>
+{"conflicting_claim": "Showing AI explanations alongside AI predictions improves the accuracy of human decisions.", "conflict_type": "definition_scope_mismatch", "explanation": "Paper A finds that explanations help people make more accurate decisions, but in a setting where the AI is far better than humans, so following the AI more often automatically improves accuracy. Paper B deliberately uses an AI about as accurate as humans and compares against a stronger baseline (showing confidence), and finds explanations do not improve team accuracy; they just increase reliance on the AI, including when it is wrong. The papers measure different things under different conditions (AI much stronger vs comparable to humans), so the conflict is largely a scope mismatch rather than a direct contradiction."}
+</answer>
+</example>
+
+Now analyse the following pair in the same way.
+
+<paper_a>
+Title: Emergent Abilities of Large Language Models (2022)
+Scaling up language models has been shown to predictably improve performance and sample efficiency on a wide range of downstream tasks. This paper instead discusses an unpredictable phenomenon that we refer to as emergent abilities of large language models. We consider an ability to be emergent if it is not present in smaller models but is present in larger models. Thus, emergent abilities cannot be predicted simply by extrapolating the performance of smaller models. The existence of such emergence implies that additional scaling could further expand the range of capabilities of language models.
+</paper_a>
+
+<paper_b>
+Title: Are Emergent Abilities of Large Language Models a Mirage? (2023)
+Recent work claims that large language models display emergent abilities, abilities not present in smaller-scale models that are present in larger-scale models. What makes emergent abilities intriguing is two-fold: their sharpness, transitioning seemingly instantaneously from not present to present, and their unpredictability, appearing at seemingly unforeseeable model scales. Here, we present an alternative explanation for emergent abilities: that for a particular task and model family, when analyzing fixed model outputs, emergent abilities appear due to the researcher's choice of metric rather than due to fundamental changes in model behavior with scale. Specifically, nonlinear or discontinuous metrics produce apparent emergent abilities, whereas linear or continuous metrics produce smooth, continuous predictable changes in model performance. We present our alternative explanation in a simple mathematical model, then test it in three complementary ways: we (1) make, test and confirm three predictions on the effect of metric choice using the InstructGPT/GPT-3 family on tasks with claimed emergent abilities; (2) make, test and confirm two predictions about metric choices in a meta-analysis of emergent abilities on BIG-Bench; and (3) show to choose metrics to produce never-before-seen seemingly emergent abilities in multiple vision tasks across diverse deep networks. Via all three analyses, we provide evidence that alleged emergent abilities evaporate with different metrics or with better statistics, and may not be a fundamental property of scaling AI models.
+</paper_b>
+
+Before deciding, check: Do the papers study the same population, setting and measurement? Is Paper B a direct replication of Paper A? Do they disagree on the direction of the effect, its size, or the method used to measure it?
+
+Return only a JSON object with exactly these keys: "conflicting_claim" (one sentence), "conflict_type" (one of contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, outdated_information), "explanation" (two to four sentences).

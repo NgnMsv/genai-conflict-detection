@@ -45,6 +45,7 @@ def build_prompt(strategy: str, pair: dict, all_pairs: list) -> str:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--strategy", choices=STRATEGIES, nargs="*", default=STRATEGIES)
+    ap.add_argument("--overwrite", action="store_true", help="re-run pairs that already have an output")
     args = ap.parse_args()
 
     out_dir = ROOT / "outputs"
@@ -52,6 +53,10 @@ def main():
     pairs = load_pairs()
     for pair in pairs:
         for strategy in args.strategy:
+            out_file = out_dir / f"{pair['pair_id']}__{strategy}.json"
+            if out_file.exists() and not args.overwrite:
+                print(f"[{strategy}] {pair['pair_id']}: already done, skipped")
+                continue
             prompt = build_prompt(strategy, pair, pairs)
             (out_dir / "prompts_used").mkdir(exist_ok=True)
             (out_dir / "prompts_used" / f"{pair['pair_id']}__{strategy}.txt").write_text(prompt, encoding="utf-8")
@@ -62,7 +67,6 @@ def main():
                 result = {"error": f"could not parse JSON: {e}", "raw_output": raw}
             record = {"pair_id": pair["pair_id"], "strategy": strategy,
                       "provider": PROVIDER, "model": MODEL, **result}
-            out_file = out_dir / f"{pair['pair_id']}__{strategy}.json"
             out_file.write_text(json.dumps(record, indent=2, ensure_ascii=False), encoding="utf-8")
             print(f"[{strategy}] {pair['pair_id']}: {result.get('conflict_type', 'ERROR')}")
 

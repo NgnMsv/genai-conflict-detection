@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair3_ai_explanations",
+  "strategy": "few_shot",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "conflicting_claim": "Explanations of machine learning model predictions improve human decision-making performance and help optimize human-AI collaboration.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A concludes that explanations of machine predictions enhance human decision-making performance and help manage the tradeoff between performance and human agency. In contrast, Paper B finds that AI explanations do not improve complementary team performance and instead lead humans to over-rely on the AI's recommendations regardless of correctness. Thus, the two studies report opposing findings regarding the utility and impact of AI explanations on human-AI collaborative performance."
+}

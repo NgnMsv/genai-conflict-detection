@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair1_smartphone_brain_drain",
+  "strategy": "few_shot",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "conflicting_claim": "The mere presence of a smartphone reduces available cognitive capacity and performance on attention-demanding tasks.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A reports that having one's smartphone nearby (e.g., on a desk) significantly diminishes cognitive capacity and task performance even when not in use. Paper B conducted a pre-registered direct replication of Paper A's second experiment using the exact same tasks and conditions, but failed to find any significant differences in cognitive performance based on smartphone location. Thus, the later study was unable to reproduce the original findings."
+}

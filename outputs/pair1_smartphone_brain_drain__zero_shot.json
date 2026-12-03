@@ -1,0 +1,10 @@
+{
+  "pair_id": "pair1_smartphone_brain_drain",
+  "strategy": "zero_shot",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "conflicting_claim": "Paper A claims that the mere presence of a smartphone reduces available cognitive capacity and performance, whereas Paper B's direct replication finds no effect of smartphone location on cognitive performance.",
+  "conflict_type": "replication_failure",
+  "explanation": "Paper A conducted experiments showing that having a smartphone nearby drains cognitive resources, even when attention is successfully maintained. In contrast, Paper B attempted a pre-registered direct replication of Paper A's second experiment and found no significant differences in cognitive task performance across smartphone location conditions. Consequently, the two papers directly disagree on whether the mere presence of a smartphone produces a measurable \"brain drain\" effect.",
+  "research_question": "Does the mere presence of a smartphone reduce a person's available cognitive capacity and performance?"
+}

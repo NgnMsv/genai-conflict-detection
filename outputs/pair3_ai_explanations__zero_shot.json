@@ -1,0 +1,11 @@
+{
+  "pair_id": "pair3_ai_explanations",
+  "strategy": "zero_shot",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "conflicting_claim": "Paper A claims that machine learning explanations effectively improve human decision-making performance and moderate the tradeoff with human agency, whereas Paper B claims that explanations do not increase complementary team performance and instead merely increase blind human compliance with AI recommendations.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A investigates how machine learning predictions and explanations affect human performance in deception detection, concluding that explanations enhance human accuracy and moderate the tradeoff between performance and agency. In contrast, Paper B evaluates human-AI team performance across three datasets when the AI has an accuracy comparable to humans, finding that explanations fail to provide complementary performance improvements. Instead of fostering beneficial reliance, Paper B observes that explanations simply increase the likelihood that humans accept AI recommendations regardless of correctness. Thus, the two studies arrive at opposing conclusions regarding the utility and impact of AI explanations on human decision-making.",
+  "paper_a_title": "On Human Predictions with Explanations and Predictions of Machine Learning Models: A Case Study on Deception Detection",
+  "paper_b_title": "Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance"
+}

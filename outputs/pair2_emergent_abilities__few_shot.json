@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair2_emergent_abilities",
+  "strategy": "few_shot",
+  "provider": "gemini",
+  "model": "gemini-3.5-flash-lite",
+  "conflicting_claim": "Large language models exhibit emergent abilities—sharp, unpredictable leaps in performance that appear only at larger scales—which are fundamental properties of scaling.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A claims that large language models possess genuine 'emergent abilities' that suddenly appear at larger scales and cannot be predicted by looking at smaller models. Paper B challenges this, arguing that these apparent emergent jumps are an artifact of the researcher's choice of nonlinear or discontinuous evaluation metrics rather than a true qualitative shift in model behavior. They disagree fundamentally on whether emergence is a real phenomenon of scaling or a byproduct of measurement methodology."
+}

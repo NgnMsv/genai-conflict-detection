@@ -1,0 +1,17 @@
+You will read two scientific texts, Paper A and Paper B, that study the same research question.
+Your task is to identify the main scientific conflict between them.
+
+<paper_a>
+Title: Brain Drain: The Mere Presence of One's Own Smartphone Reduces Available Cognitive Capacity (2017)
+Our smartphones enable—and encourage—constant connection to information, entertainment, and each other. They put the world at our fingertips, and rarely leave our sides. Although these devices have immense potential to improve welfare, their persistent presence may come at a cognitive cost. In this research, we test the "brain drain" hypothesis that the mere presence of one's own smartphone may occupy limited-capacity cognitive resources, thereby leaving fewer resources available for other tasks and undercutting cognitive performance. Results from two experiments indicate that even when people are successful at maintaining sustained attention—as when avoiding the temptation to check their phones—the mere presence of these devices reduces available cognitive capacity. Moreover, these cognitive costs are highest for those highest in smartphone dependence. We conclude by discussing the practical implications of this smartphone-induced brain drain for consumer decision-making and consumer welfare.
+</paper_a>
+
+<paper_b>
+Title: Reexamining the "brain drain" effect: A replication of Ward et al. (2017) (2022)
+The present study was a pre-registered direct replication of Ward et al.'s (2017) second experiment (OSF pre-registration found at: https://osf.io/5fq4r). This replication assigned both smartphone location (on desk, in pocket/bag, or outside of the testing room) and smartphone power (on, or off) for a total of six conditions. Participants completed an automated operation span (OSpan) task, a Cue-Dependent Go/No-Go task, and the smartphone attachment and dependency inventory. It was hypothesized that performance on an attention-demanding task (i.e., the OSpan task) would be worse for those in closer proximity to their smartphone (on desk) and that those with greater smartphone attachment and dependency would have a larger "brain drain" effect. Using the same tasks and conditions as in Ward et al.'s (2017) second experiment, the present study found that the "brain drain" effect did not replicate: there was no difference between smartphone location conditions on performance on either the o-span task or the go/no-go task. These findings demonstrate that the mere presence of one's smartphone may not be enough to affect cognitive performance. Understanding these effects is crucial in a time where smartphones are a basic necessity.
+</paper_b>
+
+Return only a JSON object with exactly these keys:
+- "conflicting_claim": the main claim on which the papers disagree (one sentence)
+- "conflict_type": one of contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, outdated_information
+- "explanation": two to four sentences explaining the disagreement

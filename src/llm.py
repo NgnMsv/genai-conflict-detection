@@ -1,14 +1,30 @@
 """Thin wrapper around LLM APIs. Default provider: Google Gemini."""
 import json
 import os
+import time
 
 PROVIDER = os.getenv("LLM_PROVIDER", "gemini")          # gemini | openai | anthropic | ollama | mock
 MODEL = os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")  # any model from ai.google.dev/gemini-api/docs/models
 TEMPERATURE = float(os.getenv("LLM_TEMPERATURE", "0"))   # 0 = as deterministic as possible (Lecture 4)
 
 
-def call_llm(prompt: str) -> str:
-    """Send one prompt, return the raw text answer."""
+def call_llm(prompt: str, retries: int = 6) -> str:
+    """Send one prompt, return the raw text answer.
+    Retries with growing waits when the API is overloaded (503) or rate-limited (429)."""
+    for attempt in range(retries):
+        try:
+            return _call_once(prompt)
+        except Exception as e:
+            msg = str(e)
+            temporary = any(code in msg for code in ("503", "429", "UNAVAILABLE", "RESOURCE_EXHAUSTED"))
+            if not temporary or attempt == retries - 1:
+                raise
+            wait = 15 * (attempt + 1)
+            print(f"   API busy ({msg[:40]}...), retrying in {wait}s")
+            time.sleep(wait)
+
+
+def _call_once(prompt: str) -> str:
     if PROVIDER == "gemini":
         from google import genai
         from google.genai import types
